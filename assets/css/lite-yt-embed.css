@@ -43,11 +43,11 @@ lite-youtube .lyt-title-text {
     word-wrap: normal;
     text-overflow: ellipsis;
     padding: 14px 10px 10px 5px;
-}
+}@media (hover:hover){
 
 lite-youtube:hover .lyt-title-text {
     color: white;
-}
+}}
 lite-youtube.lyt-activated > .lyt-title-text {
     opacity: 0;
     pointer-events: none;
